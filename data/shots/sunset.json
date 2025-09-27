@@ -5,7 +5,7 @@
   "shots": [
     {
       "id": "SUNSET_CAFE_DEL_MAR_1995_A_01",
-      "image": "assets/img/sunset/sunset_cafe_del_mar_1995_a_01.webp",
+      "image": "assets/img/sunset/sunset_cafe_del_mar_1995_a_01.png",
       "venue": "Café del Mar",
       "year": 1995,
       "alt": "Iconic terrace with silhouettes against golden horizon and gentle waves",
@@ -16,7 +16,7 @@
     },
     {
       "id": "SUNSET_MAMBO_TERRACE_1998_B_04",
-      "image": "assets/img/sunset/sunset_mambo_terrace_1998_b_04.webp",
+      "image": "assets/img/sunset/sunset_mambo_terrace_1998_b_04.png",
       "venue": "Café Mambo",
       "year": 1998,
       "alt": "Crowded terrace overlooking the bay as sun melts into sea",
@@ -27,7 +27,7 @@
     },
     {
       "id": "SUNSET_COASTLINE_2001_C_07",
-      "image": "assets/img/sunset/sunset_coastline_2001_c_07.webp",
+      "image": "assets/img/sunset/sunset_coastline_2001_c_07.png",
       "venue": "Western Coastline",
       "year": 2001,
       "alt": "Dramatic cliffs and rocky outcrops painted in tangerine light",
@@ -38,7 +38,7 @@
     },
     {
       "id": "SUNSET_SAILING_1996_D_10",
-      "image": "assets/img/sunset/sunset_sailing_1996_d_10.webp",
+      "image": "assets/img/sunset/sunset_sailing_1996_d_10.png",
       "venue": "Open Waters",
       "year": 1996,
       "alt": "Sailboat silhouetted against blazing sunset with calm seas",
@@ -49,7 +49,7 @@
     },
     {
       "id": "SUNSET_BEACH_RITUAL_2002_E_13",
-      "image": "assets/img/sunset/sunset_beach_ritual_2002_e_13.webp",
+      "image": "assets/img/sunset/sunset_beach_ritual_2002_e_13.png",
       "venue": "Cala Conta",
       "year": 2002,
       "alt": "Beach gathering with people in meditation poses facing the setting sun",
@@ -60,7 +60,7 @@
     },
     {
       "id": "SUNSET_DJ_SILHOUETTE_1999_F_16",
-      "image": "assets/img/sunset/sunset_dj_silhouette_1999_f_16.webp",
+      "image": "assets/img/sunset/sunset_dj_silhouette_1999_f_16.png",
       "venue": "Café del Mar",
       "year": 1999,
       "alt": "DJ mixing records on terrace with sunset painting the sky behind",
@@ -71,7 +71,7 @@
     },
     {
       "id": "SUNSET_CROWD_MEDITATION_2000_G_19",
-      "image": "assets/img/sunset/sunset_crowd_meditation_2000_g_19.webp",
+      "image": "assets/img/sunset/sunset_crowd_meditation_2000_g_19.png",
       "venue": "Benirràs Beach",
       "year": 2000,
       "alt": "Hippie gathering with drums and collective meditation at sunset",
@@ -82,7 +82,7 @@
     },
     {
       "id": "SUNSET_REFLECTION_1997_H_22",
-      "image": "assets/img/sunset/sunset_reflection_1997_h_22.webp",
+      "image": "assets/img/sunset/sunset_reflection_1997_h_22.png",
       "venue": "Salinas Salt Flats",
       "year": 1997,
       "alt": "Perfect mirror reflection of sunset in shallow salt water pools",
@@ -93,4 +93,3 @@
     }
   ]
 }
-

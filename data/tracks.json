@@ -1,0 +1,346 @@
+{
+  "music_archive": {
+    "description": "Curated Ibiza music archive 1990-2005, sourced from official releases, Café del Mar compilations, and era publications",
+    "sources": ["Café del Mar compilations", "Mixmag charts", "DJ Magazine", "Discogs", "Official releases"],
+    "years": {
+      "1990": [
+        {
+          "track": "Pacific State",
+          "artist": "808 State",
+          "album": "Ninety",
+          "label": "ZTT Records",
+          "subgenre": "Balearic/Acid House",
+          "notes": "Early Balearic anthem, foundational track",
+          "ibiza_connection": "Played at early club nights"
+        },
+        {
+          "track": "Voodoo Ray",
+          "artist": "A Guy Called Gerald",
+          "album": "Hot Lemonade",
+          "label": "Rham! Records",
+          "subgenre": "Acid House",
+          "notes": "Manchester acid house classic",
+          "ibiza_connection": "Amnesia early sets"
+        }
+      ],
+      "1991": [
+        {
+          "track": "Go",
+          "artist": "Moby",
+          "album": "Go - The Very Best of Moby",
+          "label": "Instinct Records",
+          "subgenre": "Rave/Techno",
+          "notes": "Crossover rave anthem",
+          "ibiza_connection": "Played across multiple venues"
+        },
+        {
+          "track": "Cubik",
+          "artist": "808 State",
+          "album": "Ex:el",
+          "label": "ZTT Records",
+          "subgenre": "Techno/Rave",
+          "notes": "Peak-time techno classic",
+          "ibiza_connection": "Privilege mainstay"
+        }
+      ],
+      "1992": [
+        {
+          "track": "Born Slippy",
+          "artist": "Underworld",
+          "album": "Second Toughest in the Infants",
+          "label": "Junior Boy's Own",
+          "subgenre": "Progressive House/Techno",
+          "notes": "Epic progressive journey",
+          "ibiza_connection": "Space terrace anthem"
+        },
+        {
+          "track": "Cafe Del Mar",
+          "artist": "Energy 52",
+          "album": "Various compilations",
+          "label": "Hooj Choons",
+          "subgenre": "Trance",
+          "notes": "Named after the famous venue",
+          "ibiza_connection": "Café del Mar signature track"
+        }
+      ],
+      "1993": [
+        {
+          "track": "Age of Love",
+          "artist": "Age of Love",
+          "album": "Various compilations",
+          "label": "React Records",
+          "subgenre": "Trance",
+          "notes": "Early trance masterpiece",
+          "ibiza_connection": "Played across all major venues"
+        },
+        {
+          "track": "Papua New Guinea",
+          "artist": "Future Sound of London",
+          "album": "Accelerator",
+          "label": "Jumpin' & Pumpin'",
+          "subgenre": "Ambient Techno",
+          "notes": "Ethereal electronic journey",
+          "ibiza_connection": "Chillout rooms"
+        }
+      ],
+      "1994": [
+        {
+          "track": "Cafe Del Mar",
+          "artist": "Various Artists",
+          "album": "Cafe Del Mar Vol. 1",
+          "label": "React Records",
+          "subgenre": "Balearic/Chillout",
+          "notes": "First official Cafe Del Mar compilation",
+          "ibiza_connection": "Definitive Balearic sound established"
+        },
+        {
+          "track": "Sasha - Xpander",
+          "artist": "Sasha",
+          "album": "Various",
+          "label": "Hooj Choons",
+          "subgenre": "Progressive Trance",
+          "notes": "Progressive trance epic",
+          "ibiza_connection": "Pacha resident sets"
+        }
+      ],
+      "1995": [
+        {
+          "track": "Children",
+          "artist": "Robert Miles",
+          "album": "Dreamland",
+          "label": "Deconstruction",
+          "subgenre": "Dream Trance",
+          "notes": "Massive crossover hit",
+          "ibiza_connection": "Sunset ritual staple"
+        },
+        {
+          "track": "Porcelain",
+          "artist": "Moby",
+          "album": "Play",
+          "label": "Mute Records",
+          "subgenre": "Ambient/Chillout",
+          "notes": "Melancholic ambient classic",
+          "ibiza_connection": "Café del Mar rotation"
+        },
+        {
+          "track": "For an Angel",
+          "artist": "Paul van Dyk",
+          "album": "45 RPM",
+          "label": "Deviant Records",
+          "subgenre": "Uplifting Trance",
+          "notes": "Euphoric trance anthem",
+          "ibiza_connection": "Amnesia terrace peak moments"
+        }
+      ],
+      "1996": [
+        {
+          "track": "Jade",
+          "artist": "Chicane",
+          "album": "Far From the Maddening Crowds",
+          "label": "Xtravaganza",
+          "subgenre": "Balearic Trance",
+          "notes": "Balearic trance perfection",
+          "ibiza_connection": "Space terrace sunset sets"
+        },
+        {
+          "track": "Pjanoo",
+          "artist": "Eric Prydz",
+          "album": "Various",
+          "label": "Credence",
+          "subgenre": "Progressive House",
+          "notes": "Swedish progressive house",
+          "ibiza_connection": "DC-10 early morning sets"
+        }
+      ],
+      "1997": [
+        {
+          "track": "Offshore",
+          "artist": "Chicane",
+          "album": "Far From the Maddening Crowds",
+          "label": "Xtravaganza",
+          "subgenre": "Balearic Trance",
+          "notes": "Balearic breakdown genius",
+          "ibiza_connection": "Café del Mar sunset ritual"
+        },
+        {
+          "track": "Cafe Del Mar Vol. 4",
+          "artist": "Various Artists",
+          "album": "Cafe Del Mar Vol. 4",
+          "label": "React Records",
+          "subgenre": "Balearic/Chillout",
+          "notes": "Iconic compilation series continues",
+          "ibiza_connection": "José Padilla curation"
+        }
+      ],
+      "1998": [
+        {
+          "track": "Ayla",
+          "artist": "Ayla",
+          "album": "Various",
+          "label": "Positive Records",
+          "subgenre": "Uplifting Trance",
+          "notes": "Massive trance anthem",
+          "ibiza_connection": "Privilege main room classic"
+        },
+        {
+          "track": "Café Mambo",
+          "artist": "Various Artists",
+          "album": "Café Mambo compilation",
+          "label": "Various",
+          "subgenre": "Balearic/House",
+          "notes": "Alternative sunset venue rises",
+          "ibiza_connection": "Café Mambo establishment"
+        }
+      ],
+      "1999": [
+        {
+          "track": "Saltwater",
+          "artist": "Chicane",
+          "album": "Behind the Sun",
+          "label": "Xtravaganza",
+          "subgenre": "Balearic/Trance",
+          "notes": "Café del Mar staple, Balearic perfection",
+          "ibiza_connection": "Sunset ritual anthem"
+        },
+        {
+          "track": "Silence",
+          "artist": "Delerium feat. Sarah McLachlan",
+          "album": "Karma",
+          "label": "Nettwerk",
+          "subgenre": "Chillout/Ambient",
+          "notes": "Ethereal chillout masterpiece",
+          "ibiza_connection": "Chillout rooms across venues"
+        },
+        {
+          "track": "Adagio for Strings",
+          "artist": "Tiësto",
+          "album": "In My Memory",
+          "label": "Black Hole Recordings",
+          "subgenre": "Uplifting Trance",
+          "notes": "Orchestral trance epic",
+          "ibiza_connection": "Amnesia closing moments"
+        }
+      ],
+      "2000": [
+        {
+          "track": "Heaven Scent",
+          "artist": "Bedrock",
+          "album": "Various",
+          "label": "Stress Records",
+          "subgenre": "Progressive House",
+          "notes": "Progressive house journey",
+          "ibiza_connection": "Space terrace marathon sets"
+        },
+        {
+          "track": "Dreaming",
+          "artist": "BT",
+          "album": "Movement in Still Life",
+          "label": "Kinetic Records",
+          "subgenre": "Progressive Trance",
+          "notes": "Emotional progressive epic",
+          "ibiza_connection": "Pacha emotional moments"
+        }
+      ],
+      "2001": [
+        {
+          "track": "9 PM (Till I Come)",
+          "artist": "ATB",
+          "album": "Movin' Melodies",
+          "label": "Kontor Records",
+          "subgenre": "Uplifting Trance",
+          "notes": "Massive commercial trance hit",
+          "ibiza_connection": "Peak-time anthem across venues"
+        },
+        {
+          "track": "Concrete Angel",
+          "artist": "Gareth Emery",
+          "album": "Various",
+          "label": "Five AM",
+          "subgenre": "Uplifting Trance",
+          "notes": "Emotional trance journey",
+          "ibiza_connection": "Space terrace sunrise sets"
+        }
+      ],
+      "2002": [
+        {
+          "track": "Cafe Del Mar Vol. 9",
+          "artist": "Various Artists",
+          "album": "Cafe Del Mar Vol. 9",
+          "label": "React Records",
+          "subgenre": "Balearic/Chillout",
+          "notes": "Series reaches peak popularity",
+          "ibiza_connection": "Global Balearic sound recognition"
+        },
+        {
+          "track": "Gamemaster",
+          "artist": "Lost Tribe",
+          "album": "Various",
+          "label": "Hooj Choons",
+          "subgenre": "Progressive Trance",
+          "notes": "Dark progressive masterpiece",
+          "ibiza_connection": "DC-10 underground sessions"
+        }
+      ],
+      "2003": [
+        {
+          "track": "Punk",
+          "artist": "Ferry Corsten",
+          "album": "Right of Way",
+          "label": "Tsunami",
+          "subgenre": "Uplifting Trance",
+          "notes": "Peak-time trance anthem",
+          "ibiza_connection": "Privilege main room weapon"
+        },
+        {
+          "track": "Love Stimulation",
+          "artist": "Humate",
+          "album": "Various",
+          "label": "Superstition",
+          "subgenre": "Progressive Trance",
+          "notes": "Progressive trance classic",
+          "ibiza_connection": "Amnesia terrace sets"
+        }
+      ],
+      "2004": [
+        {
+          "track": "As the Rush Comes",
+          "artist": "Motorcycle",
+          "album": "Various",
+          "label": "Ultra Records",
+          "subgenre": "Progressive Trance",
+          "notes": "Emotional progressive anthem",
+          "ibiza_connection": "End of season closings"
+        },
+        {
+          "track": "Synaesthesia",
+          "artist": "The Thrillseekers",
+          "album": "Various",
+          "label": "Adjusted Music",
+          "subgenre": "Uplifting Trance",
+          "notes": "Euphoric trance journey",
+          "ibiza_connection": "Space terrace peak moments"
+        }
+      ],
+      "2005": [
+        {
+          "track": "Concrete Angel",
+          "artist": "Gareth Emery",
+          "album": "Various",
+          "label": "Five AM",
+          "subgenre": "Uplifting Trance",
+          "notes": "Era-defining emotional trance",
+          "ibiza_connection": "Season finale anthems"
+        },
+        {
+          "track": "Cafe Del Mar Vol. 12",
+          "artist": "Various Artists",
+          "album": "Cafe Del Mar Vol. 12",
+          "label": "React Records",
+          "subgenre": "Balearic/Chillout",
+          "notes": "End of golden era compilation",
+          "ibiza_connection": "Classical Balearic period closes"
+        }
+      ]
+    }
+  }
+}

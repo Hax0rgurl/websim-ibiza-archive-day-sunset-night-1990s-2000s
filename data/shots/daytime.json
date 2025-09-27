@@ -5,7 +5,7 @@
   "shots": [
     {
       "id": "DAY_BORA_BORA_1999_A_01",
-      "image": "assets/img/daytime/day_bora_bora_1999_a_01.webp",
+      "image": "assets/img/daytime/day_bora_bora_1999_a_01.png",
       "venue": "Bora Bora Beach",
       "year": 1999,
       "alt": "Sun-drenched beach club with whitewashed architecture and azure waters",
@@ -16,7 +16,7 @@
     },
     {
       "id": "DAY_CAFE_MAMBO_2001_B_03",
-      "image": "assets/img/daytime/day_cafe_mambo_2001_b_03.webp",
+      "image": "assets/img/daytime/day_cafe_mambo_2001_b_03.png",
       "venue": "Café Mambo",
       "year": 2001,
       "alt": "Coastal café terrace with loungers overlooking crystalline bay",
@@ -27,7 +27,7 @@
     },
     {
       "id": "DAY_BEACHES_1995_C_07",
-      "image": "assets/img/daytime/day_beaches_1995_c_07.webp",
+      "image": "assets/img/daytime/day_beaches_1995_c_07.png",
       "venue": "Ses Salines Beach",
       "year": 1995,
       "alt": "Natural coastline with salt flats and crystalline waters",
@@ -38,7 +38,7 @@
     },
     {
       "id": "DAY_DALT_VILA_1993_D_12",
-      "image": "assets/img/daytime/day_dalt_vila_1993_d_12.webp",
+      "image": "assets/img/daytime/day_dalt_vila_1993_d_12.png",
       "venue": "Dalt Vila Streets",
       "year": 1993,
       "alt": "Narrow cobblestone streets with traditional whitewashed buildings",
@@ -49,7 +49,7 @@
     },
     {
       "id": "DAY_BUDDHA_LOUNGE_2003_E_15",
-      "image": "assets/img/daytime/day_buddha_lounge_2003_e_15.webp",
+      "image": "assets/img/daytime/day_buddha_lounge_2003_e_15.png",
       "venue": "Buddha-style Lounge",
       "year": 2003,
       "alt": "Zen-inspired lounge with flowing fabrics and meditation spaces",
@@ -60,7 +60,7 @@
     },
     {
       "id": "DAY_SANT_ANTONI_1997_F_18",
-      "image": "assets/img/daytime/day_sant_antoni_1997_f_18.webp",
+      "image": "assets/img/daytime/day_sant_antoni_1997_f_18.png",
       "venue": "Sant Antoni Bay",
       "year": 1997,
       "alt": "Bustling harbor with traditional fishing boats and modern yachts",
@@ -71,7 +71,7 @@
     },
     {
       "id": "DAY_HIDDEN_COVE_2000_G_21",
-      "image": "assets/img/daytime/day_hidden_cove_2000_g_21.webp",
+      "image": "assets/img/daytime/day_hidden_cove_2000_g_21.png",
       "venue": "Hidden Cove",
       "year": 2000,
       "alt": "Secluded rocky cove with turquoise waters and pine trees",
@@ -82,7 +82,7 @@
     },
     {
       "id": "DAY_MARKET_HIPPIE_1994_H_24",
-      "image": "assets/img/daytime/day_market_hippie_1994_h_24.webp",
+      "image": "assets/img/daytime/day_market_hippie_1994_h_24.png",
       "venue": "Las Dalias Market",
       "year": 1994,
       "alt": "Colorful hippie market with handmade crafts and flowing fabrics",
@@ -93,4 +93,3 @@
     }
   ]
 }
-

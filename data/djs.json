@@ -1,0 +1,97 @@
+{
+  "dj_profiles": {
+    "description": "Key DJ profiles who shaped Ibiza's sound 1990-2005",
+    "djs": [
+      {
+        "name": "José Padilla",
+        "venues": ["Café del Mar"],
+        "years_active": "1991-2005",
+        "signature_style": "Balearic, Chillout, Ambient",
+        "key_tracks": ["Café del Mar compilations", "Balearic ambient sets"],
+        "legacy": "Defined the Balearic sound and Café del Mar's musical identity",
+        "notable_sets": "Sunset sessions at Café del Mar (1991-2005)"
+      },
+      {
+        "name": "Alfredo Fiorito",
+        "venues": ["Amnesia", "Various"],
+        "years_active": "1976-2005",
+        "signature_style": "Eclectic, Balearic, Early House",
+        "key_tracks": ["Amnesia sets", "Balearic beat pioneer"],
+        "legacy": "Godfather of Balearic beat, influenced entire generation",
+        "notable_sets": "Legendary Amnesia sessions throughout 80s-90s"
+      },
+      {
+        "name": "Danny Rampling",
+        "venues": ["Various Ibiza venues"],
+        "years_active": "1987-2005",
+        "signature_style": "Acid House, Balearic",
+        "key_tracks": ["Shoom influence", "UK acid house pioneer"],
+        "legacy": "Brought Balearic sound to UK, acid house pioneer",
+        "notable_sets": "Early Ibiza trips, Shoom club influence"
+      },
+      {
+        "name": "Paul Oakenfold",
+        "venues": ["Various Ibiza venues"],
+        "years_active": "1987-2005", 
+        "signature_style": "Progressive House, Trance",
+        "key_tracks": ["Perfecto Fluoro", "Goa Mix"],
+        "legacy": "Global ambassador for Balearic sound",
+        "notable_sets": "Essential Mix Ibiza specials"
+      },
+      {
+        "name": "Sasha",
+        "venues": ["Pacha", "Various"],
+        "years_active": "1995-2005",
+        "signature_style": "Progressive House, Trance",
+        "key_tracks": ["Xpander", "Progressive sets"],
+        "legacy": "Progressive house master, technical mixing pioneer",
+        "notable_sets": "Pacha residency sets"
+      },
+      {
+        "name": "John Digweed",
+        "venues": ["Various"],
+        "years_active": "1995-2005",
+        "signature_style": "Progressive House, Underground",
+        "key_tracks": ["Renaissance mixes", "Bedrock"],
+        "legacy": "Progressive house perfectionist",
+        "notable_sets": "Extended progressive journeys"
+      },
+      {
+        "name": "Carl Cox",
+        "venues": ["Space", "Various"],
+        "years_active": "1990-2005",
+        "signature_style": "Techno, House",
+        "key_tracks": ["Space terrace sets", "Techno classics"],
+        "legacy": "Techno ambassador, Space terrace legend",
+        "notable_sets": "Space Terrace opening and closing parties"
+      },
+      {
+        "name": "David Morales",
+        "venues": ["Pacha", "Various"],
+        "years_active": "1992-2005",
+        "signature_style": "House, Vocal House",
+        "key_tracks": ["Needin' U", "Classic house"],
+        "legacy": "House music master, vocal house pioneer",
+        "notable_sets": "Pacha main room classics"
+      },
+      {
+        "name": "Roger Sanchez",
+        "venues": ["Pacha", "Various"],
+        "years_active": "1995-2005",
+        "signature_style": "House, Tech House",
+        "key_tracks": ["Another Chance", "Release Yourself"],
+        "legacy": "House music innovator",
+        "notable_sets": "Pacha underground sessions"
+      },
+      {
+        "name": "Fatboy Slim",
+        "venues": ["Various beach venues"],
+        "years_active": "1996-2005",
+        "signature_style": "Big Beat, Beach Party",
+        "key_tracks": ["Praise You", "Right Here Right Now"],
+        "legacy": "Brought big beat to beach culture",
+        "notable_sets": "Beach party spectaculars"
+      }
+    ]
+  }
+}

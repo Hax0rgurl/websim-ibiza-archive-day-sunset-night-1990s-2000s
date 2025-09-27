@@ -2,6 +2,9 @@
 let currentGallery = [];
 let filteredGallery = [];
 let currentLightboxIndex = 0;
+let musicData = null;
+let djData = null;
+let selectedYear = null;
 
 // Data loading
 async function loadGalleryData(timeOfDay) {
@@ -14,15 +17,150 @@ async function loadGalleryData(timeOfDay) {
     }
 }
 
+async function loadMusicData() {
+    try {
+        const [tracksResponse, djsResponse] = await Promise.all([
+            fetch('data/tracks.json'),
+            fetch('data/djs.json')
+        ]);
+        musicData = await tracksResponse.json();
+        djData = await djsResponse.json();
+        return { musicData, djData };
+    } catch (error) {
+        console.error('Error loading music data:', error);
+        return { musicData: { music_archive: { years: {} } }, djData: { dj_profiles: { djs: [] } } };
+    }
+}
+
 // Gallery initialization
 async function initializeGallery(timeOfDay) {
-    const data = await loadGalleryData(timeOfDay);
-    currentGallery = data.shots || [];
+    const [galleryData, musicDataResponse] = await Promise.all([
+        loadGalleryData(timeOfDay),
+        loadMusicData()
+    ]);
+    
+    currentGallery = galleryData.shots || [];
     filteredGallery = [...currentGallery];
     
     renderGallery();
     setupEventListeners();
     setupKeyboardNavigation();
+    initializeMusicTimeline();
+}
+
+// Music Timeline Functions
+function initializeMusicTimeline() {
+    if (!musicData) return;
+    
+    const timelineTrack = document.getElementById('timelineTrack');
+    if (!timelineTrack) return;
+    
+    const years = Object.keys(musicData.music_archive.years);
+    timelineTrack.innerHTML = years.map(year => 
+        `<div class="timeline-year" data-year="${year}">${year}</div>`
+    ).join('');
+    
+    // Setup timeline event listeners
+    timelineTrack.addEventListener('click', handleTimelineClick);
+    
+    // Setup music toggle
+    const musicToggle = document.getElementById('musicToggle');
+    if (musicToggle) {
+        musicToggle.addEventListener('click', toggleMusicArchive);
+    }
+    
+    // Setup music tabs
+    const musicTabs = document.querySelectorAll('.music-tab');
+    musicTabs.forEach(tab => {
+        tab.addEventListener('click', (e) => switchMusicTab(e.target.dataset.tab));
+    });
+    
+    // Load initial data
+    renderDJProfiles();
+}
+
+function handleTimelineClick(e) {
+    if (e.target.classList.contains('timeline-year')) {
+        const year = e.target.dataset.year;
+        selectYear(year);
+    }
+}
+
+function selectYear(year) {
+    selectedYear = year;
+    
+    // Update timeline UI
+    document.querySelectorAll('.timeline-year').forEach(el => {
+        el.classList.toggle('active', el.dataset.year === year);
+    });
+    
+    // Filter gallery by year
+    if (year) {
+        filteredGallery = currentGallery.filter(shot => shot.year.toString() === year);
+    } else {
+        filteredGallery = [...currentGallery];
+    }
+    
+    renderGallery();
+    renderYearTracks(year);
+}
+
+function toggleMusicArchive() {
+    const musicContent = document.getElementById('musicContent');
+    const musicToggle = document.getElementById('musicToggle');
+    
+    if (!musicContent || !musicToggle) return;
+    
+    const isActive = musicContent.classList.toggle('active');
+    musicToggle.textContent = isActive ? 'Hide Music Archive' : 'Show Music Archive';
+    musicToggle.classList.toggle('active', isActive);
+}
+
+function switchMusicTab(tabName) {
+    // Update tab buttons
+    document.querySelectorAll('.music-tab').forEach(tab => {
+        tab.classList.toggle('active', tab.dataset.tab === tabName);
+    });
+    
+    // Update panels
+    document.querySelectorAll('.music-panel').forEach(panel => {
+        panel.classList.toggle('active', panel.id === `${tabName}Panel`);
+    });
+}
+
+function renderYearTracks(year) {
+    const tracksGrid = document.getElementById('tracksGrid');
+    if (!tracksGrid || !musicData || !year) return;
+    
+    const yearData = musicData.music_archive.years[year];
+    if (!yearData) {
+        tracksGrid.innerHTML = '<p>No tracks available for this year.</p>';
+        return;
+    }
+    
+    tracksGrid.innerHTML = yearData.map(track => `
+        <div class="track-item">
+            <div class="track-title">${track.track}</div>
+            <div class="track-artist">${track.artist}</div>
+            <div class="track-genre">${track.subgenre}</div>
+            <div class="track-notes">${track.notes}</div>
+        </div>
+    `).join('');
+}
+
+function renderDJProfiles() {
+    const djsGrid = document.getElementById('djsGrid');
+    if (!djsGrid || !djData) return;
+    
+    const djs = djData.dj_profiles.djs || [];
+    djsGrid.innerHTML = djs.map(dj => `
+        <div class="dj-card">
+            <div class="dj-name">${dj.name}</div>
+            <div class="dj-venues">${dj.venues.join(', ')} • ${dj.years_active}</div>
+            <div class="dj-style">${dj.signature_style}</div>
+            <div class="dj-legacy">${dj.legacy}</div>
+        </div>
+    `).join('');
 }
 
 // Render gallery grid
@@ -59,7 +197,11 @@ function renderGallery() {
 // Search functionality
 function handleSearch(query) {
     const searchTerm = query.toLowerCase();
-    filteredGallery = currentGallery.filter(shot => 
+    let baseGallery = selectedYear ? 
+        currentGallery.filter(shot => shot.year.toString() === selectedYear) : 
+        currentGallery;
+    
+    filteredGallery = baseGallery.filter(shot => 
         shot.venue.toLowerCase().includes(searchTerm) ||
         shot.tags.some(tag => tag.toLowerCase().includes(searchTerm)) ||
         shot.year.toString().includes(searchTerm)
@@ -69,10 +211,14 @@ function handleSearch(query) {
 
 // Filter functionality
 function handleFilter(filter) {
+    let baseGallery = selectedYear ? 
+        currentGallery.filter(shot => shot.year.toString() === selectedYear) : 
+        currentGallery;
+        
     if (filter === 'all') {
-        filteredGallery = [...currentGallery];
+        filteredGallery = [...baseGallery];
     } else {
-        filteredGallery = currentGallery.filter(shot => 
+        filteredGallery = baseGallery.filter(shot => 
             shot.tags.some(tag => tag.toLowerCase().includes(filter.toLowerCase())) ||
             shot.venue.toLowerCase().includes(filter.toLowerCase())
         );
@@ -210,4 +356,3 @@ function lazyLoadImages() {
         });
     }
 }
-

@@ -483,3 +483,233 @@ h1, h2, h3 {
     color: white;
 }
 
+/* Music Timeline */
+.music-timeline {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #e5e5e5;
+    padding: 1rem 0;
+    margin-bottom: 2rem;
+}
+
+.timeline-container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.timeline-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.timeline-title {
+    font-size: 0.9rem;
+    font-family: var(--font-mono);
+    color: #666;
+}
+
+.timeline-toggle {
+    background: #f5f5f5;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: var(--border-radius);
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.timeline-toggle:hover,
+.timeline-toggle.active {
+    background: #333;
+    color: white;
+}
+
+.timeline-scrubber {
+    position: relative;
+    height: 3rem;
+    background: #f8f8f8;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    margin-bottom: 1rem;
+}
+
+.timeline-track {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 1rem;
+}
+
+.timeline-year {
+    flex: 1;
+    text-align: center;
+    font-size: 0.8rem;
+    font-family: var(--font-mono);
+    padding: 0.5rem;
+    cursor: pointer;
+    transition: var(--transition);
+    border-radius: 2px;
+    margin: 0 1px;
+}
+
+.timeline-year:hover {
+    background: rgba(255,255,255,0.8);
+}
+
+.timeline-year.active {
+    background: var(--primary, #333);
+    color: white;
+    font-weight: 600;
+}
+
+.music-content {
+    display: none;
+    background: white;
+    border-radius: var(--border-radius);
+    border: 1px solid #e5e5e5;
+    overflow: hidden;
+}
+
+.music-content.active {
+    display: block;
+}
+
+.music-tabs {
+    display: flex;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.music-tab {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    background: #f8f8f8;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.music-tab:hover,
+.music-tab.active {
+    background: white;
+    color: var(--primary, #333);
+}
+
+.music-panel {
+    display: none;
+    padding: 1.5rem;
+}
+
+.music-panel.active {
+    display: block;
+}
+
+.tracks-grid {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.track-item {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 1fr 1fr;
+    gap: 1rem;
+    padding: 0.75rem;
+    background: #f8f8f8;
+    border-radius: var(--border-radius);
+    font-size: 0.85rem;
+    align-items: center;
+}
+
+.track-title {
+    font-weight: 600;
+}
+
+.track-artist {
+    color: #666;
+}
+
+.track-genre {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    background: var(--primary, #333);
+    color: white;
+    border-radius: 1rem;
+    text-align: center;
+}
+
+.track-notes {
+    font-size: 0.75rem;
+    color: #888;
+    font-style: italic;
+}
+
+.dj-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+.dj-card {
+    background: #f8f8f8;
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+}
+
+.dj-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.dj-venues {
+    font-size: 0.8rem;
+    color: #666;
+    margin-bottom: 0.75rem;
+}
+
+.dj-style {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    background: var(--primary, #333);
+    color: white;
+    border-radius: 1rem;
+    display: inline-block;
+    margin-bottom: 0.75rem;
+}
+
+.dj-legacy {
+    font-size: 0.85rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+/* Responsive timeline */
+@media (max-width: 768px) {
+    .timeline-scrubber {
+        height: 4rem;
+    }
+    
+    .timeline-year {
+        font-size: 0.7rem;
+        padding: 0.25rem;
+    }
+    
+    .track-item {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+        text-align: center;
+    }
+    
+    .dj-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .music-tabs {
+        flex-direction: column;
+    }
+}

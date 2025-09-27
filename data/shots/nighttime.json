@@ -5,7 +5,7 @@
   "shots": [
     {
       "id": "NIGHT_AMNESIA_1999_A_01",
-      "image": "assets/img/night/night_amnesia_1999_a_01.webp",
+      "image": "assets/img/night/night_amnesia_1999_a_01.png",
       "venue": "Amnesia",
       "year": 1999,
       "alt": "Packed dancefloor under laser canopy with hands raised in euphoric moment",
@@ -16,7 +16,7 @@
     },
     {
       "id": "NIGHT_PACHA_2001_B_04",
-      "image": "assets/img/night/night_pacha_2001_b_04.webp",
+      "image": "assets/img/night/night_pacha_2001_b_04.png",
       "venue": "Pacha",
       "year": 2001,
       "alt": "Intimate dancefloor with red lighting and sophisticated crowd",
@@ -27,7 +27,7 @@
     },
     {
       "id": "NIGHT_SPACE_TERRACE_1996_C_07",
-      "image": "assets/img/night/space_terrace_1996_c_07.webp",
+      "image": "assets/img/night/space_terrace_1996_c_07.png",
       "venue": "Space Terrace",
       "year": 1996,
       "alt": "Open-air terrace with starlit sky and distant island lights",
@@ -38,7 +38,7 @@
     },
     {
       "id": "NIGHT_PRIVILEGE_1994_D_10",
-      "image": "assets/img/night/night_privilege_1994_d_10.webp",
+      "image": "assets/img/night/night_privilege_1994_d_10.png",
       "venue": "Privilege (Ku)",
       "year": 1994,
       "alt": "Massive main room with pyramid architecture and laser show",
@@ -49,7 +49,7 @@
     },
     {
       "id": "NIGHT_ES_PARADIS_2003_E_13",
-      "image": "assets/img/night/night_es_paradis_2003_e_13.webp",
+      "image": "assets/img/night/night_es_paradis_2003_e_13.png",
       "venue": "Es Paradis",
       "year": 2003,
       "alt": "Water party with foam cannons and dancers on elevated platforms",
@@ -60,7 +60,7 @@
     },
     {
       "id": "NIGHT_DC10_2002_F_16",
-      "image": "assets/img/night/night_dc10_2002_f_16.webp",
+      "image": "assets/img/night/night_dc10_2002_f_16.png",
       "venue": "DC-10",
       "year": 2002,
       "alt": "Underground atmosphere with minimal lighting and serious dancers",
@@ -71,7 +71,7 @@
     },
     {
       "id": "NIGHT_EDEN_1998_G_19",
-      "image": "assets/img/night/night_eden_1998_g_19.webp",
+      "image": "assets/img/night/night_eden_1998_g_19.png",
       "venue": "Eden",
       "year": 1998,
       "alt": "Multi-level club with neon accents and energetic crowd",
@@ -82,7 +82,7 @@
     },
     {
       "id": "NIGHT_AFTERHOURS_2000_H_22",
-      "image": "assets/img/night/night_afterhours_2000_h_22.webp",
+      "image": "assets/img/night/night_afterhours_2000_h_22.png",
       "venue": "Afterhours Venue",
       "year": 2000,
       "alt": "Dawn breaking over exhausted but euphoric dancers still moving",
@@ -93,4 +93,3 @@
     }
   ]
 }
-
