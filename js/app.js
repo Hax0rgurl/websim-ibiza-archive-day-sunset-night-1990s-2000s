@@ -10,6 +10,7 @@ let selectedYear = null;
 async function loadGalleryData(timeOfDay) {
     try {
         const response = await fetch(`data/shots/${timeOfDay}.json`);
+        if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
         return await response.json();
     } catch (error) {
         console.error('Error loading gallery data:', error);
@@ -23,6 +24,9 @@ async function loadMusicData() {
             fetch('data/tracks.json'),
             fetch('data/djs.json')
         ]);
+        if (!tracksResponse.ok) throw new Error(`HTTP error! status: ${tracksResponse.status} on tracks.json`);
+        if (!djsResponse.ok) throw new Error(`HTTP error! status: ${djsResponse.status} on djs.json`);
+
         musicData = await tracksResponse.json();
         djData = await djsResponse.json();
         return { musicData, djData };
@@ -33,11 +37,23 @@ async function loadMusicData() {
 }
 
 // Gallery initialization
-async function initializeGallery(timeOfDay) {
+export async function initializeGallery(timeOfDay) {
+    const galleryMain = document.querySelector('.gallery-main');
+    if (galleryMain) {
+        galleryMain.classList.add('loading');
+        galleryMain.insertAdjacentHTML('afterbegin', '<div class="loading-indicator">Loading Archive...</div>');
+    }
+
     const [galleryData, musicDataResponse] = await Promise.all([
         loadGalleryData(timeOfDay),
         loadMusicData()
     ]);
+    
+    if (galleryMain) {
+        galleryMain.classList.remove('loading');
+        const loader = galleryMain.querySelector('.loading-indicator');
+        if (loader) loader.remove();
+    }
     
     currentGallery = galleryData.shots || [];
     filteredGallery = [...currentGallery];

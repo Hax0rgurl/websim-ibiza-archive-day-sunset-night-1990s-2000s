@@ -262,6 +262,22 @@ h1, h2, h3 {
     max-width: var(--max-width);
     margin: 0 auto;
     padding: 2rem 1rem;
+    position: relative;
+    min-height: 50vh;
+}
+
+.loading-indicator {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--font-mono);
+    color: #999;
+    display: none; /* Hidden by default */
+}
+
+.gallery-main.loading .loading-indicator {
+    display: block;
 }
 
 .gallery-grid {
