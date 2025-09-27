@@ -1,0 +1,96 @@
+{
+  "pack_id": "NIGHTTIME_COLLECTION_1990_2005",
+  "time_of_day": "Nighttime",
+  "year_range": "1990-2005",
+  "shots": [
+    {
+      "id": "NIGHT_AMNESIA_1999_A_01",
+      "image": "assets/img/night/night_amnesia_1999_a_01.webp",
+      "venue": "Amnesia",
+      "year": 1999,
+      "alt": "Packed dancefloor under laser canopy with hands raised in euphoric moment",
+      "tags": ["club", "dancefloor", "lasers", "euphoria", "hands-up"],
+      "camera": {"focal_length_mm": 35, "aperture": "f/2.8", "shutter": "1/100", "iso": 800},
+      "wb_k": 3800,
+      "notes": "Peak euphoria under the famous Amnesia terrace canopy"
+    },
+    {
+      "id": "NIGHT_PACHA_2001_B_04",
+      "image": "assets/img/night/night_pacha_2001_b_04.webp",
+      "venue": "Pacha",
+      "year": 2001,
+      "alt": "Intimate dancefloor with red lighting and sophisticated crowd",
+      "tags": ["club", "intimate", "sophisticated", "red-lighting", "dancefloor"],
+      "camera": {"focal_length_mm": 50, "aperture": "f/2.8", "shutter": "1/80", "iso": 1000},
+      "wb_k": 3600,
+      "notes": "Pacha's legendary main room in full swing"
+    },
+    {
+      "id": "NIGHT_SPACE_TERRACE_1996_C_07",
+      "image": "assets/img/night/space_terrace_1996_c_07.webp",
+      "venue": "Space Terrace",
+      "year": 1996,
+      "alt": "Open-air terrace with starlit sky and distant island lights",
+      "tags": ["terrace", "open-air", "starlit", "island-lights", "space"],
+      "camera": {"focal_length_mm": 24, "aperture": "f/2.8", "shutter": "1/60", "iso": 1600},
+      "wb_k": 4400,
+      "notes": "Space terrace under Mediterranean stars"
+    },
+    {
+      "id": "NIGHT_PRIVILEGE_1994_D_10",
+      "image": "assets/img/night/night_privilege_1994_d_10.webp",
+      "venue": "Privilege (Ku)",
+      "year": 1994,
+      "alt": "Massive main room with pyramid architecture and laser show",
+      "tags": ["club", "massive", "pyramid", "laser-show", "architecture"],
+      "camera": {"focal_length_mm": 24, "aperture": "f/2.8", "shutter": "1/100", "iso": 1200},
+      "wb_k": 3700,
+      "notes": "World's largest nightclub at its 90s peak"
+    },
+    {
+      "id": "NIGHT_ES_PARADIS_2003_E_13",
+      "image": "assets/img/night/night_es_paradis_2003_e_13.webp",
+      "venue": "Es Paradis",
+      "year": 2003,
+      "alt": "Water party with foam cannons and dancers on elevated platforms",
+      "tags": ["water-party", "foam", "dancers", "platforms", "euphoria"],
+      "camera": {"focal_length_mm": 35, "aperture": "f/4", "shutter": "1/125", "iso": 800},
+      "wb_k": 3800,
+      "notes": "Legendary water parties in the pyramid club"
+    },
+    {
+      "id": "NIGHT_DC10_2002_F_16",
+      "image": "assets/img/night/night_dc10_2002_f_16.webp",
+      "venue": "DC-10",
+      "year": 2002,
+      "alt": "Underground atmosphere with minimal lighting and serious dancers",
+      "tags": ["underground", "minimal", "serious", "authentic", "dancefloor"],
+      "camera": {"focal_length_mm": 50, "aperture": "f/2.8", "shutter": "1/60", "iso": 1600},
+      "wb_k": 3600,
+      "notes": "DC-10's raw, underground aesthetic emerging"
+    },
+    {
+      "id": "NIGHT_EDEN_1998_G_19",
+      "image": "assets/img/night/night_eden_1998_g_19.webp",
+      "venue": "Eden",
+      "year": 1998,
+      "alt": "Multi-level club with neon accents and energetic crowd",
+      "tags": ["multi-level", "neon", "energetic", "club", "levels"],
+      "camera": {"focal_length_mm": 35, "aperture": "f/2.8", "shutter": "1/100", "iso": 1000},
+      "wb_k": 3700,
+      "notes": "Eden's architectural complexity in full effect"
+    },
+    {
+      "id": "NIGHT_AFTERHOURS_2000_H_22",
+      "image": "assets/img/night/night_afterhours_2000_h_22.webp",
+      "venue": "Afterhours Venue",
+      "year": 2000,
+      "alt": "Dawn breaking over exhausted but euphoric dancers still moving",
+      "tags": ["afterhours", "dawn", "exhausted", "euphoria", "sunrise"],
+      "camera": {"focal_length_mm": 85, "aperture": "f/2.8", "shutter": "1/60", "iso": 800},
+      "wb_k": 4200,
+      "notes": "The famous Ibiza afterhours culture"
+    }
+  ]
+}
+

@@ -1,0 +1,96 @@
+{
+  "pack_id": "DAYTIME_COLLECTION_1990_2005",
+  "time_of_day": "Daytime",
+  "year_range": "1990-2005",
+  "shots": [
+    {
+      "id": "DAY_BORA_BORA_1999_A_01",
+      "image": "assets/img/daytime/day_bora_bora_1999_a_01.webp",
+      "venue": "Bora Bora Beach",
+      "year": 1999,
+      "alt": "Sun-drenched beach club with whitewashed architecture and azure waters",
+      "tags": ["beach", "club", "whitewash", "azure", "relaxed"],
+      "camera": {"focal_length_mm": 35, "aperture": "f/4", "shutter": "1/250", "iso": 200},
+      "wb_k": 5000,
+      "notes": "Iconic beach club gathering spot, pre-sunset ritual"
+    },
+    {
+      "id": "DAY_CAFE_MAMBO_2001_B_03",
+      "image": "assets/img/daytime/day_cafe_mambo_2001_b_03.webp",
+      "venue": "Café Mambo",
+      "year": 2001,
+      "alt": "Coastal café terrace with loungers overlooking crystalline bay",
+      "tags": ["cafe", "terrace", "coastal", "loungers", "view"],
+      "camera": {"focal_length_mm": 50, "aperture": "f/2.8", "shutter": "1/200", "iso": 100},
+      "wb_k": 4900,
+      "notes": "Daytime chill before the famous sunset ritual"
+    },
+    {
+      "id": "DAY_BEACHES_1995_C_07",
+      "image": "assets/img/daytime/day_beaches_1995_c_07.webp",
+      "venue": "Ses Salines Beach",
+      "year": 1995,
+      "alt": "Natural coastline with salt flats and crystalline waters",
+      "tags": ["beach", "natural", "salt-flats", "pristine", "coastal"],
+      "camera": {"focal_length_mm": 24, "aperture": "f/8", "shutter": "1/320", "iso": 100},
+      "wb_k": 5200,
+      "notes": "Undeveloped Ibiza - pristine natural beauty"
+    },
+    {
+      "id": "DAY_DALT_VILA_1993_D_12",
+      "image": "assets/img/daytime/day_dalt_vila_1993_d_12.webp",
+      "venue": "Dalt Vila Streets",
+      "year": 1993,
+      "alt": "Narrow cobblestone streets with traditional whitewashed buildings",
+      "tags": ["streets", "cobblestone", "traditional", "old-town", "heritage"],
+      "camera": {"focal_length_mm": 35, "aperture": "f/5.6", "shutter": "1/160", "iso": 200},
+      "wb_k": 4800,
+      "notes": "Historic quarter before mass tourism"
+    },
+    {
+      "id": "DAY_BUDDHA_LOUNGE_2003_E_15",
+      "image": "assets/img/daytime/day_buddha_lounge_2003_e_15.webp",
+      "venue": "Buddha-style Lounge",
+      "year": 2003,
+      "alt": "Zen-inspired lounge with flowing fabrics and meditation spaces",
+      "tags": ["lounge", "zen", "meditation", "fabrics", "spiritual"],
+      "camera": {"focal_length_mm": 85, "aperture": "f/2.8", "shutter": "1/125", "iso": 400},
+      "wb_k": 4700,
+      "notes": "Alternative spiritual culture emerging in early 2000s"
+    },
+    {
+      "id": "DAY_SANT_ANTONI_1997_F_18",
+      "image": "assets/img/daytime/day_sant_antoni_1997_f_18.webp",
+      "venue": "Sant Antoni Bay",
+      "year": 1997,
+      "alt": "Bustling harbor with traditional fishing boats and modern yachts",
+      "tags": ["harbor", "boats", "marina", "fishing", "yachts"],
+      "camera": {"focal_length_mm": 50, "aperture": "f/4", "shutter": "1/200", "iso": 100},
+      "wb_k": 5100,
+      "notes": "Traditional meets modern - fishing village transformation"
+    },
+    {
+      "id": "DAY_HIDDEN_COVE_2000_G_21",
+      "image": "assets/img/daytime/day_hidden_cove_2000_g_21.webp",
+      "venue": "Hidden Cove",
+      "year": 2000,
+      "alt": "Secluded rocky cove with turquoise waters and pine trees",
+      "tags": ["cove", "secluded", "turquoise", "rocks", "pines"],
+      "camera": {"focal_length_mm": 24, "aperture": "f/11", "shutter": "1/250", "iso": 100},
+      "wb_k": 5300,
+      "notes": "Secret spots known only to locals and early visitors"
+    },
+    {
+      "id": "DAY_MARKET_HIPPIE_1994_H_24",
+      "image": "assets/img/daytime/day_market_hippie_1994_h_24.webp",
+      "venue": "Las Dalias Market",
+      "year": 1994,
+      "alt": "Colorful hippie market with handmade crafts and flowing fabrics",
+      "tags": ["market", "hippie", "crafts", "colorful", "bohemian"],
+      "camera": {"focal_length_mm": 35, "aperture": "f/4", "shutter": "1/160", "iso": 200},
+      "wb_k": 4800,
+      "notes": "Counter-culture market tradition continues"
+    }
+  ]
+}
+
