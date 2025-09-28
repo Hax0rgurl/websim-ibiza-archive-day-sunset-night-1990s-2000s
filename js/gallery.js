@@ -30,6 +30,8 @@ function render() {
     gridEl.querySelectorAll('.gallery-item').forEach(item => {
         item.addEventListener('click', () => {
             const index = parseInt(item.dataset.index, 10);
+            const shot = filteredShots[index];
+            window.dispatchEvent(new CustomEvent('arg:shotViewed', { detail: { id: shot.id } }));
             openLightbox(index, filteredShots);
         });
         item.addEventListener('keydown', (e) => {

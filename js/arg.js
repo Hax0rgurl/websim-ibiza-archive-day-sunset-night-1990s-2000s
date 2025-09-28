@@ -1,80 +1,59 @@
 // js/arg.js
-const CODES = {
-  daytime: "BMD", // Bora Bora, Mambo, Dalt Vila
-  sunset: "CMD",  // Café del Mar, Mambo, DJ
-  nighttime: "APD" // Amnesia, Pacha, DC-10
+const ARG_STATE_KEY = 'ibiza_arg_state_v1';
+const REQUIRED = {
+  daytime: 'DAY_BUDDHA_LOUNGE_2003_E_15',
+  sunset: 'SUNSET_REFLECTION_1997_H_22',
+  nighttime: 'NIGHT_SPACE_TERRACE_1996_C_07',
 };
-const MASTER = "BMD-APD-CMD";
+const CODES = { daytime: 'SOL', sunset: 'MAR', nighttime: 'NOX' };
 
-function getProgress() {
-  try {
-    return JSON.parse(localStorage.getItem("argProgress")) || { daytime: false, sunset: false, nighttime: false, unlocked: false };
-  } catch {
-    return { daytime: false, sunset: false, nighttime: false, unlocked: false };
-  }
+function getTimeOfDay() {
+  const c = document.body.className;
+  if (c.includes('daytime-theme')) return 'daytime';
+  if (c.includes('sunset-theme')) return 'sunset';
+  if (c.includes('night-theme')) return 'nighttime';
+  return null;
 }
 
-function setProgress(p) {
-  localStorage.setItem("argProgress", JSON.stringify(p));
+function loadState() {
+  try { return JSON.parse(localStorage.getItem(ARG_STATE_KEY)) || {}; } catch { return {}; }
+}
+function saveState(state) { localStorage.setItem(ARG_STATE_KEY, JSON.stringify(state)); }
+
+function renderPanel() {
+  const panel = document.getElementById('argPanel');
+  if (!panel) return;
+  const statusEl = document.getElementById('argStatus');
+  const codeEl = document.getElementById('argCode');
+  const state = loadState();
+  const found = Object.keys(CODES).filter(k => state[k]);
+  const remaining = Object.keys(CODES).filter(k => !state[k]);
+
+  statusEl.textContent = found.length === 3
+    ? 'Unlocked: You found all three sigils.'
+    : `Progress ${found.length}/3 • Remaining: ${remaining.join(', ')}`;
+
+  codeEl.textContent = found.length ? `Codes: ${found.map(k => CODES[k]).join(' - ')}` : '';
+  panel.classList.toggle('unlocked', found.length === 3);
 }
 
-function statusText(p) {
-  const count = ["daytime", "nighttime", "sunset"].filter(k => p[k]).length;
-  return `${count}/3`;
-}
-
-export function initArg(context) {
-  const progress = getProgress();
-
-  if (context === "index") {
-    const input = document.getElementById("argMasterInput");
-    const submit = document.getElementById("argMasterSubmit");
-    const status = document.getElementById("argMasterStatus");
-    const progressText = document.getElementById("argProgressText");
-    const unlocked = document.getElementById("argUnlocked");
-
-    if (!input || !submit || !status || !progressText) return;
-
-    progressText.textContent = statusText(progress);
-
-    submit.addEventListener("click", () => {
-      const val = (input.value || "").trim().toUpperCase();
-      if (val === MASTER) {
-        progress.unlocked = true;
-        setProgress(progress);
-        status.textContent = "Unlocked. Secret exhibit revealed.";
-        if (unlocked) unlocked.hidden = false;
-      } else {
-        status.textContent = "Incorrect final code. Hint: Order is DAY-NIGHT-SUNSET.";
+function handleShotViewed(e) {
+  const time = getTimeOfDay();
+  if (!time) return;
+  const shotId = e.detail?.id;
+  if (shotId && shotId === REQUIRED[time]) {
+    const state = loadState();
+    if (!state[time]) {
+      state[time] = true;
+      saveState(state);
+      renderPanel();
+      if (Object.keys(CODES).every(k => state[k])) {
+        alert('Archive Key Unlocked: SOL-MAR-NOX\nBonus: You unlocked the full music timeline filters.');
+        document.getElementById('musicToggle')?.click();
       }
-    });
-
-    if (progress.unlocked && unlocked) {
-      unlocked.hidden = false;
     }
-    return;
-  }
-
-  // per-page puzzle
-  const input = document.getElementById("argInput");
-  const submit = document.getElementById("argSubmit");
-  const status = document.getElementById("argStatus");
-  if (!input || !submit || !status) return;
-
-  submit.addEventListener("click", () => {
-    const val = (input.value || "").trim().toUpperCase();
-    const correct = CODES[context];
-    if (val === correct) {
-      const p = getProgress();
-      p[context] = true;
-      setProgress(p);
-      status.textContent = "Correct. Return to Archive to enter the final master code.";
-    } else {
-      status.textContent = "Incorrect. Use venue initials as hinted.";
-    }
-  });
-
-  if (progress[context]) {
-    status.textContent = "Solved on this page.";
   }
 }
+
+window.addEventListener('arg:shotViewed', handleShotViewed);
+document.addEventListener('DOMContentLoaded', renderPanel);

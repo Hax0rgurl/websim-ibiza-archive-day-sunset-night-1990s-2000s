@@ -32,17 +32,6 @@
     </header>
 
     <main class="portal-main">
-        <!-- ARG Master Lock -->
-        <section class="arg-panel" id="argMaster">
-            <h3 class="arg-title">Archive Puzzle</h3>
-            <p class="arg-hint">Solve Day / Sunset / Night codes on their pages. Enter the final code here as DAY-NIGHT-SUNSET.</p>
-            <div class="arg-inputs">
-                <input id="argMasterInput" type="text" placeholder="e.g., BMD-APD-CMD" aria-label="Final archive code">
-                <button id="argMasterSubmit">Unlock</button>
-            </div>
-            <p class="arg-status" id="argMasterStatus">Progress: <span id="argProgressText">0/3</span> solved</p>
-        </section>
-
         <div class="time-periods">
             <a href="daytime.html" class="period-card daytime-card" style="background-image:url('assets/img/daytime/day_bora_bora_1999_a_01.png');">
                 <div class="period-overlay">
@@ -103,25 +92,11 @@
                 </div>
             </div>
         </section>
-
-        <!-- Unlocked Section -->
-        <section class="arg-unlocked" id="argUnlocked" hidden>
-            <h3>Unlocked: Salinas Reflection (1997)</h3>
-            <figure class="arg-figure">
-                <img src="assets/img/sunset/sunset_reflection_1997_h_22.png" alt="Perfect mirror reflection of sunset in Salinas salt flats, 1997">
-                <figcaption>Secret Exhibit • Salinas Salt Flats • 1997 • Mirror dusk geometry</figcaption>
-            </figure>
-        </section>
     </main>
 
     <footer class="site-footer">
         <p>&copy; 2024 Ibiza Archive. Educational/archival content. Generated imagery for historical recreation.</p>
     </footer>
-
-    <script type="module">
-        import { initArg } from './js/arg.js';
-        initArg('index');
-    </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 </body>
 </html>
