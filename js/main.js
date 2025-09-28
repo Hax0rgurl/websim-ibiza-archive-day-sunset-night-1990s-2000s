@@ -1,8 +1,8 @@
 // js/main.js
-import { loadGalleryData, loadMusicData, loadDJData } from 'data';
-import { init as initGallery, setSourceByYear } from 'gallery';
-import { init as initLightbox } from 'lightbox';
-import { init as initMusic } from 'music';
+import { loadGalleryData, loadMusicData, loadDJData } from './data.js';
+import { init as initGallery, setSourceByYear } from './gallery.js';
+import { init as initLightbox } from './lightbox.js';
+import { init as initMusic } from './music.js';
 
 function getTimeOfDay() {
     const bodyClass = document.body.className;

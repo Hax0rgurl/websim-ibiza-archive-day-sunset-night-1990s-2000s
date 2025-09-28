@@ -1,5 +1,5 @@
 // js/gallery.js
-import { open as openLightbox } from 'lightbox';
+import { open as openLightbox } from './lightbox.js';
 
 let baseShots = [];
 let currentSourceShots = [];
