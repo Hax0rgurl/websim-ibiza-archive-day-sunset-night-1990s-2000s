@@ -5,9 +5,9 @@ let baseShots = [];
 let currentSourceShots = [];
 let filteredShots = [];
 
-const gridEl = document.getElementById('galleryGrid');
-const searchInput = document.getElementById('searchInput');
-const filterPillsContainer = document.getElementById('filterPills');
+let gridEl;
+let searchInput;
+let filterPillsContainer;
 
 function render() {
     if (!gridEl) return;
@@ -74,6 +74,10 @@ export function setSourceByYear(year) {
 }
 
 export function init(shots) {
+    gridEl = document.getElementById('galleryGrid');
+    searchInput = document.getElementById('searchInput');
+    filterPillsContainer = document.getElementById('filterPills');
+    
     baseShots = shots;
     currentSourceShots = [...shots];
 

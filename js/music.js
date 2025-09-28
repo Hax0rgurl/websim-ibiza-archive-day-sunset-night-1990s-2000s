@@ -3,12 +3,7 @@ let musicData = null;
 let djData = null;
 let onYearChangeCallback = () => {};
 
-const timelineTrack = document.getElementById('timelineTrack');
-const musicToggle = document.getElementById('musicToggle');
-const musicContent = document.getElementById('musicContent');
-const musicTabs = document.querySelectorAll('.music-tab');
-const tracksGrid = document.getElementById('tracksGrid');
-const djsGrid = document.getElementById('djsGrid');
+let timelineTrack, musicToggle, musicContent, musicTabs, tracksGrid, djsGrid;
 
 function renderYearTracks(year) {
     if (!tracksGrid || !musicData || !year) {
@@ -51,7 +46,7 @@ function selectYear(year) {
     renderYearTracks(year);
 
     if (year) {
-      if (!musicContent.classList.contains('active')) {
+      if (musicContent && !musicContent.classList.contains('active')) {
           toggleMusicArchive();
       }
       switchMusicTab('tracks');
@@ -75,6 +70,13 @@ function switchMusicTab(tabName) {
 }
 
 export function init(_musicData, _djData, onYearChange) {
+    timelineTrack = document.getElementById('timelineTrack');
+    musicToggle = document.getElementById('musicToggle');
+    musicContent = document.getElementById('musicContent');
+    musicTabs = document.querySelectorAll('.music-tab');
+    tracksGrid = document.getElementById('tracksGrid');
+    djsGrid = document.getElementById('djsGrid');
+
     musicData = _musicData;
     djData = _djData;
     onYearChangeCallback = onYearChange;

@@ -1,12 +1,7 @@
 // js/lightbox.js
 let currentGallery = [];
 let currentIndex = 0;
-const lightboxEl = document.getElementById('lightbox');
-const imageEl = document.getElementById('lightboxImage');
-const infoEl = document.getElementById('lightboxInfo');
-const prevBtn = document.getElementById('lightboxPrev');
-const nextBtn = document.getElementById('lightboxNext');
-const closeBtn = document.getElementById('lightboxClose');
+let lightboxEl, imageEl, infoEl, prevBtn, nextBtn, closeBtn;
 
 function render() {
     if (!lightboxEl || !imageEl || !infoEl || currentGallery.length === 0) return;
@@ -24,14 +19,18 @@ export function open(index, gallery) {
     currentGallery = gallery;
     currentIndex = index;
     render();
-    lightboxEl.classList.add('active');
-    document.body.style.overflow = 'hidden';
-    closeBtn.focus();
+    if (lightboxEl) {
+        lightboxEl.classList.add('active');
+        document.body.style.overflow = 'hidden';
+        closeBtn.focus();
+    }
 }
 
 export function close() {
-    lightboxEl.classList.remove('active');
-    document.body.style.overflow = '';
+    if (lightboxEl) {
+        lightboxEl.classList.remove('active');
+        document.body.style.overflow = '';
+    }
 }
 
 function navigate(direction) {
@@ -44,6 +43,13 @@ function navigate(direction) {
 }
 
 export function init() {
+    lightboxEl = document.getElementById('lightbox');
+    imageEl = document.getElementById('lightboxImage');
+    infoEl = document.getElementById('lightboxInfo');
+    prevBtn = document.getElementById('lightboxPrev');
+    nextBtn = document.getElementById('lightboxNext');
+    closeBtn = document.getElementById('lightboxClose');
+    
     if (!lightboxEl || !closeBtn || !prevBtn || !nextBtn) return;
 
     closeBtn.addEventListener('click', close);
