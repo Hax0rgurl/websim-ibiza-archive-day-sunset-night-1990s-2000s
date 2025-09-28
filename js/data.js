@@ -4,7 +4,7 @@
 const fallbackGalleryData = {
     daytime: {
         shots: [
-            { id: "DAY_BORA_BORA_1999_A_01", image: "assets/img/daytime/day_bora_bora_1999_a_01.png", venue: "Bora Bora Beach", year: 1999, alt: "Sun-drenched beach club with whitewashed architecture and azure waters", tags: ["beach", "club", "whitewash", "azure", "relaxed"] },
+            {},
             { id: "DAY_CAFE_MAMBO_2001_B_03", image: "assets/img/daytime/day_cafe_mambo_2001_b_03.png", venue: "Café Mambo", year: 2001, alt: "Coastal café terrace with loungers overlooking crystalline bay", tags: ["cafe", "terrace", "coastal", "loungers", "view"] },
             { id: "DAY_DALT_VILA_1993_D_12", image: "assets/img/daytime/day_dalt_vila_1993_d_12.png", venue: "Dalt Vila Streets", year: 1993, alt: "Narrow cobblestone streets with traditional whitewashed buildings", tags: ["streets", "cobblestone", "traditional", "old-town", "heritage"] }
         ]
