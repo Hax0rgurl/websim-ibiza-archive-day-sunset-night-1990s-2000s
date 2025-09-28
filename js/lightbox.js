@@ -22,7 +22,7 @@ export function open(index, gallery) {
     if (lightboxEl) {
         lightboxEl.classList.add('active');
         document.body.style.overflow = 'hidden';
-        closeBtn.focus();
+        if(closeBtn) closeBtn.focus();
     }
 }
 
@@ -49,7 +49,7 @@ export function init() {
     prevBtn = document.getElementById('lightboxPrev');
     nextBtn = document.getElementById('lightboxNext');
     closeBtn = document.getElementById('lightboxClose');
-    
+
     if (!lightboxEl || !closeBtn || !prevBtn || !nextBtn) return;
 
     closeBtn.addEventListener('click', close);

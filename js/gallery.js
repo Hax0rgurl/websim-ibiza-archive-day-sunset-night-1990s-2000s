@@ -1,5 +1,5 @@
 // js/gallery.js
-import { open as openLightbox } from './lightbox.js';
+import { open as openLightbox } from 'lightbox';
 
 let baseShots = [];
 let currentSourceShots = [];
@@ -77,7 +77,7 @@ export function init(shots) {
     gridEl = document.getElementById('galleryGrid');
     searchInput = document.getElementById('searchInput');
     filterPillsContainer = document.getElementById('filterPills');
-    
+
     baseShots = shots;
     currentSourceShots = [...shots];
 

@@ -3,7 +3,12 @@ let musicData = null;
 let djData = null;
 let onYearChangeCallback = () => {};
 
-let timelineTrack, musicToggle, musicContent, musicTabs, tracksGrid, djsGrid;
+let timelineTrack;
+let musicToggle;
+let musicContent;
+let musicTabs;
+let tracksGrid;
+let djsGrid;
 
 function renderYearTracks(year) {
     if (!tracksGrid || !musicData || !year) {
@@ -46,7 +51,7 @@ function selectYear(year) {
     renderYearTracks(year);
 
     if (year) {
-      if (musicContent && !musicContent.classList.contains('active')) {
+      if (!musicContent.classList.contains('active')) {
           toggleMusicArchive();
       }
       switchMusicTab('tracks');
@@ -61,10 +66,12 @@ function toggleMusicArchive() {
 }
 
 function switchMusicTab(tabName) {
-    document.querySelectorAll('.music-tab').forEach(tab => {
+    const musicTabElements = document.querySelectorAll('.music-tab');
+    const musicPanelElements = document.querySelectorAll('.music-panel');
+    musicTabElements.forEach(tab => {
         tab.classList.toggle('active', tab.dataset.tab === tabName);
     });
-    document.querySelectorAll('.music-panel').forEach(panel => {
+    musicPanelElements.forEach(panel => {
         panel.classList.toggle('active', panel.id === `${tabName}Panel`);
     });
 }
@@ -73,7 +80,6 @@ export function init(_musicData, _djData, onYearChange) {
     timelineTrack = document.getElementById('timelineTrack');
     musicToggle = document.getElementById('musicToggle');
     musicContent = document.getElementById('musicContent');
-    musicTabs = document.querySelectorAll('.music-tab');
     tracksGrid = document.getElementById('tracksGrid');
     djsGrid = document.getElementById('djsGrid');
 
@@ -108,6 +114,7 @@ export function init(_musicData, _djData, onYearChange) {
         musicToggle.addEventListener('click', toggleMusicArchive);
     }
 
+    musicTabs = document.querySelectorAll('.music-tab');
     musicTabs.forEach(tab => {
         tab.addEventListener('click', (e) => switchMusicTab(e.target.dataset.tab));
     });
